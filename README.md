@@ -4,7 +4,15 @@ My personal portfolio showcasing my projects, technical skills, and contact info
 
 ## Current Status
 
-Day 1 completed: created the project structure and semantic HTML foundation.
+Day 2 completed: Added semantic About, Skills, and Contact sections with accessible navigation and form validation.
+
+## Features
+
+- Single-page navigation
+- About and technical skills sections
+- Accessible contact form
+- Required-field and email validation
+- Keyboard-friendly links and form controls
 
 ## Technologies
 
