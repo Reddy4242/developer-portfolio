@@ -4,15 +4,17 @@ My personal portfolio showcasing my projects, technical skills, and contact info
 
 ## Current Status
 
-Day 2 completed: Added semantic About, Skills, and Contact sections with accessible navigation and form validation.
+Portfolio Version 1 completed with responsive styling and basic JavaScript interactions.
 
 ## Features
 
-- Single-page navigation
-- About and technical skills sections
-- Accessible contact form
-- Required-field and email validation
-- Keyboard-friendly links and form controls
+- Responsive single-page navigation
+- About, Skills, Projects, and Contact sections
+- Mobile-friendly layout
+- Accessible contact form with browser validation
+- JavaScript form confirmation
+- Automatically updated copyright year
+- GitHub project link
 
 ## Technologies
 

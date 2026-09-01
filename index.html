@@ -17,6 +17,7 @@
             <ul>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
@@ -39,9 +40,21 @@
                 <li>JavaScript</li>
             </ul>
         </section>
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <article>
+                <h3>Developer Portfolio</h3>
+                <p>responsive portfolio created using HTML, CSS, and JavaScript</p>
+                <a href="https://github.com/Reddy4242/developer-portfolio" target="_blank" rel="noopener noreferrer">
+                    View on GitHub
+                </a>
+            </article>
+
+        </section>
         <section id="contact">
             <h2>Contact Me</h2>
-            <form>
+            <form id="contact-form">
                 <div>
                     <label for="contact-name">Name</label>
                     <input type="text" id="contact-name" name="name" autocomplete="name" required>
@@ -56,10 +69,11 @@
                 </div>
                 <button type="submit">Send Message</button>
             </form>
+            <p id="form-status" aria-live="polite"></p>
         </section>
     </main>
     <footer>
-        <p>&copy; 2026 Raja Reddy.</p>
+        <p>&copy; <span id="current-year">0000</span> Raja Reddy.</p>
     </footer>
     <script src="js/script.js"></script>
 </body>
