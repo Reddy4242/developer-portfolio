@@ -2,6 +2,10 @@
 
 My personal portfolio showcasing my projects, technical skills, and contact information.
 
+## Live Demo
+
+[View My Portfolio](https://reddy4242.github.io/developer-portfolio/)
+
 ## Current Status
 
 Portfolio Version 1 completed with responsive styling and basic JavaScript interactions.
